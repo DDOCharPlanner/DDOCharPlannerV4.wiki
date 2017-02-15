@@ -6,5 +6,5 @@ We have a couple of features that are currently planned as well as adding back a
 
 Hope you enjoy the program.  If you have any issues please leave us a note on the Forums at https://www.ddo.com/forums/showthread.php/427100-Character-Planner-Series-4-xx or open an issue here on GitHub.
 
-A help file can be found in the code section [Here](https://github.com/DDOCharPlanner/DDOCharPlannerV4/blob/master/DDOCharGenPlanner.docx).  Future releases will include it in the zip file.  
+A help file can be found in the code section [Here](https://github.com/DDOCharPlanner/DDOCharPlannerV4/blob/master/DDOCharGenPlanner.pdf).  Future releases will include it in the zip file.  
 
