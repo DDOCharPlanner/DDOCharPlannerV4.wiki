@@ -1,10 +1,13 @@
 A big thank you goes out to Ron Hiler the original creator of the first DDO Character Planner back in 2006.
 ## Programmer Hall of Fame:
+
     Ron Hiler (general messer upper of code
     DragonStar (True messer upper of code :) )
     Muiread (aka plus10swordofpimp and/or Eric)
     Ascendant Madness(random tidbits for feats, item and enhancement data)
-## contributor Hall of Fame:
+
+## Contributor Hall of Fame:
+
    Dworkin (much equipment)
    ChimRitchells} (general data input)
    Valoir Wildfire} (Graphics Input)
@@ -12,7 +15,7 @@ A big thank you goes out to Ron Hiler the original creator of the first DDO Char
    Kevin Larson aka'Martdon' (Bugs/Data/Graphics)
    Simon Sweetman } (Equipment)
    Andrew Sessions aka 'Awaterujin' (Data/Graphics)
-   Matt Lowery}
+   Matt Lowery
    Shaun Woodruff}
    BuckGB
    Cataclysm
