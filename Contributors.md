@@ -1,9 +1,9 @@
-# A big thank you goes out to Ron Hiler the original creator of the first DDO Character Planner back in 2006.
+A big thank you goes out to Ron Hiler the original creator of the first DDO Character Planner back in 2006.
 ## Programmer Hall of Fame:
     Ron Hiler (general messer upper of code
     DragonStar (True messer upper of code :) )
     Muiread (aka plus10swordofpimp and/or Eric)
-    Ascendant Madness(random tidbits for feats, item and enhancement data)\\par \
+    Ascendant Madness(random tidbits for feats, item and enhancement data)
 ## contributor Hall of Fame:
    Dworkin (much equipment)
    ChimRitchells} (general data input)
