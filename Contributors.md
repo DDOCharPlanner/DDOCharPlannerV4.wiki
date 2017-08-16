@@ -8,14 +8,14 @@ A big thank you goes out to Ron Hiler the original creator of the first DDO Char
 ## Contributor Hall of Fame:
 
 *    Dworkin (much equipment)
-*    ChimRitchells} (general data input)
-*    Valoir Wildfire} (Graphics Input)
-*    Hordo} (grammar and syntax)
+*    ChimRitchells (general data input)
+*    Valoir Wildfire (Graphics Input)
+*    Hordo (grammar and syntax)
 *    Kevin Larson aka'Martdon' (Bugs/Data/Graphics)
-*    Simon Sweetman } (Equipment)
+*    Simon Sweetman  (Equipment)
 *    Andrew Sessions aka 'Awaterujin' (Data/Graphics)
 *    Matt Lowery
-*    Shaun Woodruff}
+*    Shaun Woodruff
 *    BuckGB
 *    Cataclysm
 *    Garix (new enhancements)
