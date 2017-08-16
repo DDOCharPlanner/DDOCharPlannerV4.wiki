@@ -27,7 +27,7 @@ A big thank you goes out to Ron Hiler the original creator of the first DDO Char
 
 ## Data Input:
 
-*    Tech13 aka 'Shoemaker' (Equipment)
+*    [technical-13](https://github.com/Technical-13) (AKA [Technical_13](http://ddowiki.com/page/User:Technical_13)/[ShoeMaker](https://www.ddo.com/forums/member.php/381639-Shoemaker?tab=aboutme) (Equipment))
 *    Shindoku (new enhancements and data updates)
 
 ## Special Thanks:
