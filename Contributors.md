@@ -23,11 +23,11 @@ A big thank you goes out to Ron Hiler the original creator of the first DDO Char
 
 ## Programmers:
 
-*    Jonesth3 (Current Programer)
+*    Tom.JonesJr (Current Programer)
 
 ## Data Input:
 
-*    Tech13 aka 'Shoemaker'} (Equipment)
+*    Tech13 aka 'Shoemaker' (Equipment)
 *    Shindoku (new enhancements and data updates)
 
 ## Special Thanks:
